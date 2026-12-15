@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Mohan Babu University Cloud Computing - service models, virtualisation, storage, security and cloud-native architecture.">
+  <title>Cloud Computing · Mohan Babu University</title>
+  <link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../assets/css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="nav-shell">
+      <a class="brand" href="../../index.html" aria-label="Mohan Babu University home">
+        <img class="brand-logo" src="../../assets/img/mbu-logo.jpg" alt="Mohan Babu University logo" width="46" height="46">
+        <span class="brand-text">
+          <span class="brand-name">Mohan Babu University</span>
+          <span class="brand-sub">Academic Portal</span>
+        </span>
+      </a>
+
+      <input class="nav-toggle" type="checkbox" id="nav-toggle" aria-label="Toggle navigation menu">
+      <label class="nav-toggle-label" for="nav-toggle">
+        <span class="bar bar-1"></span>
+        <span class="bar bar-2"></span>
+        <span class="bar bar-3"></span>
+      </label>
+
+      <nav class="primary-nav" aria-label="Primary">
+        <ul class="nav-list">
+          <li class="nav-item"><a class="nav-link" href="../../index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html" aria-current="page">Cloud Computing</a></li>
+          <li class="nav-item nav-dropdown">
+            <button class="nav-link nav-toggle-btn" type="button" aria-haspopup="true">
+              Subjects
+              <span class="caret" aria-hidden="true"></span>
+            </button>
+            <ul class="dropdown-menu">
+              <li>
+                <a class="dropdown-link" href="index.html">
+                  <span class="dropdown-icon" aria-hidden="true">C</span>
+                  <span class="dropdown-text">
+                    <span class="dropdown-title">Cloud Computing</span>
+                    <span class="dropdown-desc">Modules, labs &amp; service models</span>
+                  </span>
+                </a>
+              </li>
+              <li>
+                <a class="dropdown-link" href="../data-science/index.html">
+                  <span class="dropdown-icon" aria-hidden="true">D</span>
+                  <span class="dropdown-text">
+                    <span class="dropdown-title">Data Science</span>
+                    <span class="dropdown-desc">The complete laboratory project</span>
+                  </span>
+                </a>
+              </li>
+            </ul>
+          </li>
+          <li class="nav-item"><a class="nav-link" href="../../hackathons/index.html">Hackathons</a></li>
+          <li class="nav-item"><a class="nav-link" href="../../projects/index.html">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="../../skill-learn/index.html">Skill Learn</a></li>
+          <li class="nav-item"><a class="nav-link" href="../../career/index.html">Career</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="shell">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="../../index.html">Home</a>
+          <span aria-hidden="true">/</span>
+          <span>Subjects</span>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">Cloud Computing</span>
+        </nav>
+        <p class="eyebrow">Subject · Semester V</p>
+        <h1>Cloud Computing</h1>
+        <p class="lead">
+          The subject that turned computing into a utility. Start with the
+          handout to see the plan, read the master notes unit by unit, and use
+          the orientation below to hold the big ideas together: service and
+          deployment models, virtualisation, storage, security and cloud-native
+          architecture.
+        </p>
+        <div class="chip-row">
+          <span class="chip">2 course files</span>
+          <span class="chip">Full semester</span>
+          <span class="chip">Handout + master notes</span>
+          <span class="chip">Works offline</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="subject" aria-labelledby="subject-title">
+      <div class="shell">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">The subject</p>
+            <h2 id="subject-title">Computing as a utility.</h2>
+          </div>
+          <p>
+            Cloud computing is the on-demand delivery of computing power,
+            storage, databases, networks and software over the internet, with
+            usage metered and paid for like electricity.
+          </p>
+        </div>
+
+        <div class="grid grid-2 grid--wide">
+          <article class="card">
+            <p class="card-kicker">Definition</p>
+            <h3>What cloud computing is</h3>
+            <p>
+              Cloud computing is a model for enabling convenient, on-demand
+              network access to a shared pool of configurable computing
+              resources — networks, servers, storage, applications and services
+              — that can be provisioned and released quickly with minimal
+              management effort.
+            </p>
+            <p class="mt-20">
+              The important shift is economic, not just technical. Instead of
+              buying servers for the busiest day of the year, you rent capacity
+              when you need it and release it when you do not. The provider
+              owns the hardware; you own the design, the data and the decisions
+              about how much to use.
+            </p>
+          </article>
+
+          <article class="card">
+            <p class="card-kicker">Why it matters</p>
+            <h3>From owning to renting</h3>
+            <p>
+              The same idea reshapes cost, scale and speed. A student can rent
+              a small virtual machine for an afternoon; a company can grow from
+              one request per minute to thousands without ordering hardware.
+            </p>
+            <ul class="check-list mt-20">
+              <li>Elastic capacity instead of fixed, over-provisioned hardware.</li>
+              <li>Pay-as-you-go pricing that turns capital cost into operating cost.</li>
+              <li>Global reach from a browser, without building a data centre.</li>
+              <li>Managed services that remove routine patching and maintenance.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--paper" id="models" aria-labelledby="models-title">
+      <div class="shell">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">How it is delivered</p>
+            <h2 id="models-title">Three service models, four places to run them.</h2>
+          </div>
+          <p>
+            Service models describe how much of the stack the provider manages.
+            Deployment models describe who shares the infrastructure. Most real
+            systems combine several of each.
+          </p>
+        </div>
+
+        <div class="grid grid-3">
+          <article class="card">
+            <p class="card-kicker">IaaS · Infrastructure</p>
+            <h3>Infrastructure as a Service</h3>
+            <p>
+              Raw compute, storage and networking, rented as virtual machines
+              or containers. You choose the operating system, install the
+              runtime and manage everything above it. Maximum control, maximum
+              responsibility.
+            </p>
+            <div class="tag-row">
+              <span class="tag tag--navy">Amazon EC2</span>
+              <span class="tag tag--navy">Azure VMs</span>
+              <span class="tag tag--navy">Compute Engine</span>
+            </div>
+          </article>
+
+          <article class="card">
+            <p class="card-kicker">PaaS · Platform</p>
+            <h3>Platform as a Service</h3>
+            <p>
+              A managed runtime, database and middleware on which you deploy
+              code without patching servers. The provider handles scaling and
+              the operating system; you handle the application and its data.
+            </p>
+            <div class="tag-row">
+              <span class="tag tag--navy">App Engine</span>
+              <span class="tag tag--navy">Heroku</span>
+              <span class="tag tag--navy">App Service</span>
+            </div>
+          </article>
+
+          <article class="card">
+            <p class="card-kicker">SaaS · Software</p>
+            <h3>Software as a Service</h3>
+            <p>
+              A complete application delivered in the browser. There is nothing
+              to install or upgrade; you subscribe, sign in and use it. The
+              provider manages the entire stack beneath the interface.
+            </p>
+            <div class="tag-row">
+              <span class="tag tag--navy">Gmail</span>
+              <span class="tag tag--navy">Microsoft 365</span>
+              <span class="tag tag--navy">Salesforce</span>
+            </div>
+          </article>
+        </div>
+
+        <div class="mt-28">
+          <p class="eyebrow">Deployment models</p>
+        </div>
+
+        <div class="grid grid-4">
+          <article class="card">
+            <p class="card-kicker">Public</p>
+            <h3>Public cloud</h3>
+            <p>Resources are owned by a provider and shared across many customers over the public internet.</p>
+          </article>
+          <article class="card">
+            <p class="card-kicker">Private</p>
+            <h3>Private cloud</h3>
+            <p>Infrastructure is dedicated to one organisation, run on-site or hosted, for tighter control and compliance.</p>
+          </article>
+          <article class="card">
+            <p class="card-kicker">Hybrid</p>
+            <h3>Hybrid cloud</h3>
+            <p>Sensitive workloads stay private while elastic or public-facing parts run in the public cloud.</p>
+          </article>
+          <article class="card">
+            <p class="card-kicker">Community</p>
+            <h3>Community cloud</h3>
+            <p>Several organisations with shared concerns — such as universities — share one managed environment.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tight" id="concepts" aria-labelledby="concepts-title">
+      <div class="shell">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Key ideas</p>
+            <h2 id="concepts-title">What to carry into the lab.</h2>
+          </div>
+          <p>
+            These terms recur in every unit. Learn them once, precisely, and the
+            rest of the syllabus becomes easier to place.
+          </p>
+        </div>
+
+        <div class="grid grid-2 grid--wide">
+          <article class="card">
+            <p class="card-kicker">Vocabulary</p>
+            <h3>Six ideas worth knowing cold</h3>
+            <ul class="check-list">
+              <li><strong>Virtualisation</strong> — many isolated virtual machines on one physical host.</li>
+              <li><strong>Elasticity</strong> — automatic growth and shrinkage with demand.</li>
+              <li><strong>Multi-tenancy</strong> — one shared platform serving many isolated customers.</li>
+              <li><strong>Metering</strong> — measuring consumption so usage can be billed.</li>
+              <li><strong>Fault tolerance</strong> — continuing to serve when a component fails.</li>
+              <li><strong>Shared responsibility</strong> — the provider secures the cloud; you secure what you put in it.</li>
+            </ul>
+          </article>
+
+          <div class="callout">
+            <h3>Read with a question.</h3>
+            <p>
+              As you work through each unit, ask: which parts of this stack does
+              the provider manage, and which parts remain mine? That single
+              question separates IaaS from PaaS, private from public, and a
+              reliable design from an expensive accident.
+            </p>
+            <p class="mt-20">
+              The course material is generous. Read one unit, write the answer
+              in your own words, and only then move on.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="materials" aria-labelledby="materials-title">
+      <div class="shell">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Course materials</p>
+            <h2 id="materials-title">Two files. The whole semester.</h2>
+          </div>
+          <p>
+            Open either file in the browser or keep a copy on your device. The
+            handout sets the plan; the course material is the reading that fills
+            it in.
+          </p>
+        </div>
+
+        <div class="material-grid">
+          <article class="material-card">
+            <div class="material-head">
+              <span class="material-icon material-icon--doc" aria-hidden="true">DOC</span>
+              <div>
+                <h3>Course Handout</h3>
+                <p>
+                  The official plan for the subject: objectives, learning
+                  outcomes, unit-wise coverage, assessment pattern and the
+                  laboratory schedule. Read this first.
+                </p>
+              </div>
+            </div>
+            <ul class="material-meta">
+              <li>DOC</li>
+              <li>330 KB</li>
+              <li>Course plan</li>
+              <li>Opens in Word</li>
+            </ul>
+            <div class="material-actions">
+              <a class="btn btn-primary" href="../../assets/img/CC_CHO-SBosubabu.doc"
+                 download="Cloud Computing - Course Handout.doc"
+                 aria-label="Download the course handout, DOC, 330 KB">Download handout</a>
+            </div>
+          </article>
+
+          <article class="material-card">
+            <div class="material-head">
+              <span class="material-icon material-icon--pdf" aria-hidden="true">PDF</span>
+              <div>
+                <h3>Course Material</h3>
+                <p>
+                  The master reading for the semester: unit-wise notes,
+                  diagrams and reference material covering the full Cloud
+                  Computing syllabus.
+                </p>
+              </div>
+            </div>
+            <ul class="material-meta">
+              <li>PDF</li>
+              <li>18.1 MB</li>
+              <li>All units</li>
+            </ul>
+            <div class="material-actions">
+              <a class="btn btn-primary" href="../../assets/img/Cloud_computing_coursematerial.pdf"
+                 target="_blank" rel="noopener">Open material</a>
+              <a class="btn btn-ghost" href="../../assets/img/Cloud_computing_coursematerial.pdf"
+                 download="Cloud Computing - Course Material.pdf"
+                 aria-label="Download the course material, PDF, 18.1 MB">Download</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--paper" aria-labelledby="using-title">
+      <div class="shell">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">How to use it</p>
+            <h2 id="using-title">Read with a purpose.</h2>
+          </div>
+          <p>
+            The material is generous. You are not expected to read all of it in
+            one sitting — work through it alongside the laboratory tasks.
+          </p>
+        </div>
+
+        <div class="step-grid">
+          <article class="step-card">
+            <span class="step-num">01</span>
+            <h3>Plan</h3>
+            <p>Read the handout once. Note the unit order, the assessment weights and the laboratory checkpoints.</p>
+          </article>
+          <article class="step-card">
+            <span class="step-num">02</span>
+            <h3>Read</h3>
+            <p>Take one unit at a time from the course material. Summarise it in your own words before moving on.</p>
+          </article>
+          <article class="step-card">
+            <span class="step-num">03</span>
+            <h3>Apply</h3>
+            <p>Match each unit to a laboratory task. If a concept has no task, invent a small one.</p>
+          </article>
+          <article class="step-card">
+            <span class="step-num">04</span>
+            <h3>Revise</h3>
+            <p>Return to your own summaries, not the source, in the week before the assessment.</p>
+          </article>
+        </div>
+
+        <div class="callout mt-26">
+          <h3>Keep a copy offline.</h3>
+          <p>
+            Download both files once and keep them with your semester notes.
+            Course pages change, connections fail, and an offline copy is the
+            simplest revision insurance you can have.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="../../index.html" aria-label="Mohan Babu University home">
+            <img class="brand-logo" src="../../assets/img/mbu-logo.jpg" alt="Mohan Babu University logo" width="46" height="46">
+            <span class="brand-text">
+              <span class="brand-name">Mohan Babu University</span>
+              <span class="brand-sub">Academic Portal</span>
+            </span>
+          </a>
+          <p>
+            A calm, considered academic portal for the students of Mohan Babu
+            University. Built with semantic HTML and pure CSS.
+          </p>
+          <p class="footer-note">Department of Data Science</p>
+        </div>
+
+        <div class="footer-col">
+          <h3>Explore</h3>
+          <ul>
+            <li><a href="../../index.html">Home</a></li>
+            <li><a href="index.html">Cloud Computing</a></li>
+            <li><a href="../../hackathons/index.html">Hackathons</a></li>
+            <li><a href="../../projects/index.html">Projects</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Learn</h3>
+          <ul>
+            <li><a href="../data-science/index.html">Data Science Lab</a></li>
+            <li><a href="../../skill-learn/index.html">Skill Learn</a></li>
+            <li><a href="../../career/index.html">Career studio</a></li>
+            <li><a href="../../hackathons/index.html">Hackathon guide</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Academic</h3>
+          <address>
+            <strong>Semester V · 2026–27</strong><br>
+            Faculty of Computing<br>
+            Mohan Babu University<br>
+            Tirupati, Andhra Pradesh
+          </address>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 Mohan Babu University · Tirupati</span>
+        <span>Designed with pure HTML &amp; CSS · No JavaScript</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

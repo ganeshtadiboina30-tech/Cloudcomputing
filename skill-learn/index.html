@@ -1,0 +1,821 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Mohan Babu University skill learn - an illustrative Data Scientist roadmap with 8 categories, editable statuses and CSS progress bars.">
+  <title>Skill Learn · Mohan Babu University</title>
+  <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="nav-shell">
+      <a class="brand" href="../index.html" aria-label="Mohan Babu University home">
+        <img class="brand-logo" src="../assets/img/mbu-logo.jpg" alt="Mohan Babu University logo" width="46" height="46">
+        <span class="brand-text">
+          <span class="brand-name">Mohan Babu University</span>
+          <span class="brand-sub">Academic Portal</span>
+        </span>
+      </a>
+
+      <input class="nav-toggle" type="checkbox" id="nav-toggle" aria-label="Toggle navigation menu">
+      <label class="nav-toggle-label" for="nav-toggle">
+        <span class="bar bar-1"></span>
+        <span class="bar bar-2"></span>
+        <span class="bar bar-3"></span>
+      </label>
+
+      <nav class="primary-nav" aria-label="Primary">
+        <ul class="nav-list">
+          <li class="nav-item"><a class="nav-link" href="../index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="../Subjects/cloud-computing/index.html">Cloud Computing</a></li>
+          <li class="nav-item nav-dropdown">
+            <button class="nav-link nav-toggle-btn" type="button" aria-haspopup="true">
+              Subjects
+              <span class="caret" aria-hidden="true"></span>
+            </button>
+            <ul class="dropdown-menu">
+              <li>
+                <a class="dropdown-link" href="../Subjects/cloud-computing/index.html">
+                  <span class="dropdown-icon" aria-hidden="true">C</span>
+                  <span class="dropdown-text">
+                    <span class="dropdown-title">Cloud Computing</span>
+                    <span class="dropdown-desc">Modules, labs &amp; service models</span>
+                  </span>
+                </a>
+              </li>
+              <li>
+                <a class="dropdown-link" href="../Subjects/data-science/index.html">
+                  <span class="dropdown-icon" aria-hidden="true">D</span>
+                  <span class="dropdown-text">
+                    <span class="dropdown-title">Data Science</span>
+                    <span class="dropdown-desc">The complete laboratory project</span>
+                  </span>
+                </a>
+              </li>
+            </ul>
+          </li>
+          <li class="nav-item"><a class="nav-link" href="../hackathons/index.html">Hackathons</a></li>
+          <li class="nav-item"><a class="nav-link" href="../projects/index.html">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html" aria-current="page">Skill Learn</a></li>
+          <li class="nav-item"><a class="nav-link" href="../career/index.html">Career</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="shell">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="../index.html">Home</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">Skill Learn</span>
+        </nav>
+        <p class="eyebrow">Learning roadmap · DATA SCIENTIST</p>
+        <h1>Skill Learn.</h1>
+        <p class="lead">
+A working dashboard for the Data Scientist goal: eight categories, clear importance, editable statuses and a visual progress bar for every skill. It is a roadmap, not a claim of mastery.
+        </p>
+        <div class="chip-row">
+          <span class="chip">8 categories</span>
+          <span class="chip">43 roadmap skills</span>
+          <span class="chip">Illustrative progress</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tight" id="guide">
+      <div class="shell">
+        <div class="notice">
+          <h3>How to read this dashboard</h3>
+          <p>
+            <strong>
+              Statuses and progress values are illustrative planning defaults,
+              not measured proficiency.
+            </strong>
+            They sketch a route toward the Data Scientist role. Change a card
+            to Completed only after you have actually finished the work.
+          </p>
+          <p>
+            Importance describes how valuable a skill is to the profession —
+            it is not a statement about your current level. Progress is tracked
+            separately, here as an editable example.
+          </p>
+        </div>
+        <div class="legend">
+          <span><span class="skill-status">Not Started</span> No work recorded yet.</span>
+          <span><span class="skill-status skill-status--learning">Learning</span> In progress.</span>
+          <span><span class="skill-status skill-status--done">Completed</span> Ready to use when genuinely finished.</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--paper" aria-label="Roadmap at a glance">
+      <div class="shell stats-grid">
+        <div class="stat"><strong>08</strong><span>Skill categories</span></div>
+        <div class="stat"><strong>43</strong><span>Roadmap skills</span></div>
+        <div class="stat"><strong>03</strong><span>Editable statuses</span></div>
+        <div class="stat"><strong>01</strong><span>Career goal</span></div>
+      </div>
+    </section>
+
+    <section class="section" id="dashboard" aria-labelledby="dashboard-title">
+      <div class="shell">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">The roadmap</p>
+            <h2 id="dashboard-title">Category by category.</h2>
+          </div>
+          <p>
+            Start with the Core skills, then move through High, Useful and
+            Emerging. Each bar is CSS-only and can be updated by changing one
+            class.
+          </p>
+        </div>
+
+        <div class="skill-dashboard">
+          <article class="card skill-category">
+            <div class="skill-cat-head">
+              <span class="category-letter" aria-hidden="true">A</span>
+              <div>
+                <h3>Programming</h3>
+                <p>The languages and structures behind reliable analysis code. 4 skills.</p>
+              </div>
+            </div>
+            <ul class="skill-list">
+              <li class="skill-item">
+                <p class="skill-category-tag">Category: A · Programming</p>
+                <div class="skill-top">
+                  <h4 class="skill-name">Python</h4>
+                  <span class="skill-status skill-status--learning">Learning</span>
+                </div>
+                <p class="skill-importance">Importance: Core</p>
+                <div class="skill-bar" role="img" aria-label="Illustrative progress: 55 percent">
+                  <span class="skill-fill fill-55"></span>
+                </div>
+                <p class="skill-why">Why it matters: Default language for data work, modelling and automation.</p>
+              </li>
+              <li class="skill-item">
+                <p class="skill-category-tag">Category: A · Programming</p>
+                <div class="skill-top">
+                  <h4 class="skill-name">Java</h4>
+                  <span class="skill-status">Not Started</span>
+                </div>
+                <p class="skill-importance">Importance: Useful</p>
+                <div class="skill-bar" role="img" aria-label="Illustrative progress: 0 percent">
+                  <span class="skill-fill fill-0"></span>
+                </div>
+                <p class="skill-why">Why it matters: Builds strong object-oriented habits and backend reasoning.</p>
+              </li>
+              <li class="skill-item">
+                <p class="skill-category-tag">Category: A · Programming</p>
+                <div class="skill-top">
+                  <h4 class="skill-name">Data Structures and Algorithms</h4>
+                  <span class="skill-status">Not Started</span>
+                </div>
+                <p class="skill-importance">Importance: High</p>
+                <div class="skill-bar" role="img" aria-label="Illustrative progress: 0 percent">
+                  <span class="skill-fill fill-0"></span>
+                </div>
+                <p class="skill-why">Why it matters: Improves efficiency, logic and interview performance.</p>
+              </li>
+              <li class="skill-item">
+                <p class="skill-category-tag">Category: A · Programming</p>
+                <div class="skill-top">
+                  <h4 class="skill-name">Object-Oriented Programming</h4>
+                  <span class="skill-status">Not Started</span>
+                </div>
+                <p class="skill-importance">Importance: High</p>
+                <div class="skill-bar" role="img" aria-label="Illustrative progress: 0 percent">
+                  <span class="skill-fill fill-0"></span>
+                </div>
+                <p class="skill-why">Why it matters: Keeps larger analysis programs organised and reusable.</p>
+              </li>
+            </ul>
+          </article>
+          <article class="card skill-category">
+            <div class="skill-cat-head">
+              <span class="category-letter" aria-hidden="true">B</span>
+              <div>
+                <h3>Data Analysis</h3>
+                <p>Turning raw tables into clean, understandable evidence. 7 skills.</p>
+              </div>
+            </div>
+            <ul class="skill-list">
+              <li class="skill-item">
+                <p class="skill-category-tag">Category: B · Data Analysis</p>
+                <div class="skill-top">
+                  <h4 class="skill-name">NumPy</h4>
+                  <span class="skill-status skill-status--learning">Learning</span>
+                </div>
+                <p class="skill-importance">Importance: Core</p>
+                <div class="skill-bar" role="img" aria-label="Illustrative progress: 40 percent">
+                  <span class="skill-fill fill-40"></span>
+                </div>
+                <p class="skill-why">Why it matters: Fast array operations underpin most analysis libraries.</p>
+              </li>
+              <li class="skill-item">
+                <p class="skill-category-tag">Category: B · Data Analysis</p>
+                <div class="skill-top">
+                  <h4 class="skill-name">Pandas</h4>
+                  <span class="skill-status skill-status--learning">Learning</span>
+                </div>
+                <p class="skill-importance">Importance: Core</p>
+                <div class="skill-bar" role="img" aria-label="Illustrative progress: 50 percent">
+                  <span class="skill-fill fill-50"></span>
+                </div>
+                <p class="skill-why">Why it matters: The everyday tool for cleaning and shaping tables.</p>
+              </li>
+              <li class="skill-item">
+                <p class="skill-category-tag">Category: B · Data Analysis</p>
+                <div class="skill-top">
+                  <h4 class="skill-name">Data Cleaning</h4>
+                  <span class="skill-status skill-status--learning">Learning</span>
+                </div>
+                <p class="skill-importance">Importance: Core</p>
+                <div class="skill-bar" role="img" aria-label="Illustrative progress: 45 percent">
+                  <span class="skill-fill fill-45"></span>
+                </div>
+                <p class="skill-why">Why it matters: Real data is messy; reliable results start here.</p>
+              </li>
+              <li class="skill-item">
+                <p class="skill-category-tag">Category: B · Data Analysis</p>
+                <div class="skill-top">
+                  <h4 class="skill-name">Exploratory Data Analysis</h4>
+                  <span class="skill-status skill-status--learning">Learning</span>
+                </div>
+                <p class="skill-importance">Importance: Core</p>
+                <div class="skill-bar" role="img" aria-label="Illustrative progress: 40 percent">
+                  <span class="skill-fill fill-40"></span>
+                </div>
+                <p class="skill-why">Why it matters: Finds patterns and problems before any modelling.</p>
+              </li>
+              <li class="skill-item">
+                <p class="skill-category-tag">Category: B · Data Analysis</p>
+                <div class="skill-top">
+                  <h4 class="skill-name">Data Visualization</h4>
+                  <span class="skill-status skill-status--learning">Learning</span>
+                </div>
+                <p class="skill-importance">Importance: Core</p>
+                <div class="skill-bar" role="img" aria-label="Illustrative progress: 45 percent">
+                  <span class="skill-fill fill-45"></span>
+                </div>
+                <p class="skill-why">Why it matters: Turns findings into something others can act on.</p>
+              </li>
+              <li class="skill-item">
+                <p class="skill-category-tag">Category: B · Data Analysis</p>
+                <div class="skill-top">
+                  <h4 class="skill-name">Matplotlib</h4>
+                  <span class="skill-status skill-status--learning">Learning</span>
+                </div>
+                <p class="skill-importance">Importance: High</p>
+                <div class="skill-bar" role="img" aria-label="Illustrative progress: 40 percent">
+                  <span class="skill-fill fill-40"></span>
+                </div>
+                <p class="skill-why">Why it matters: Gives full control over every part of a plot.</p>
+              </li>
+              <li class="skill-item">
+                <p class="skill-category-tag">Category: B · Data Analysis</p>
+                <div class="skill-top">
+                  <h4 class="skill-name">Seaborn</h4>
+                  <span class="skill-status skill-status--learning">Learning</span>
+                </div>
+                <p class="skill-importance">Importance: High</p>
+                <div class="skill-bar" role="img" aria-label="Illustrative progress: 35 percent">
+                  <span class="skill-fill fill-35"></span>
+                </div>
+                <p class="skill-why">Why it matters: Builds attractive statistical charts quickly.</p>
+              </li>
+            </ul>
+          </article>
+          <article class="card skill-category">
+            <div class="skill-cat-head">
+              <span class="category-letter" aria-hidden="true">C</span>
+              <div>
+                <h3>Mathematics &amp; Statistics</h3>
+                <p>The reasoning that makes a model's output interpretable. 5 skills.</p>
+              </div>
+            </div>
+            <ul class="skill-list">
+              <li class="skill-item">
+                <p class="skill-category-tag">Category: C · Mathematics &amp; Statistics</p>
+                <div class="skill-top">
+                  <h4 class="skill-name">Linear Algebra</h4>
+                  <span class="skill-status">Not Started</span>
+                </div>
+                <p class="skill-importance">Importance: High</p>
+                <div class="skill-bar" role="img" aria-label="Illustrative progress: 0 percent">
+                  <span class="skill-fill fill-0"></span>
+                </div>
+                <p class="skill-why">Why it matters: Vectors and matrices explain how many models learn.</p>
+              </li>
+              <li class="skill-item">
+                <p class="skill-category-tag">Category: C · Mathematics &amp; Statistics</p>
+                <div class="skill-top">
+                  <h4 class="skill-name">Probability</h4>
+                  <span class="skill-status">Not Started</span>
+                </div>
+                <p class="skill-importance">Importance: Core</p>
+                <div class="skill-bar" role="img" aria-label="Illustrative progress: 0 percent">
+                  <span class="skill-fill fill-0"></span>
+                </div>
+                <p class="skill-why">Why it matters: The language of uncertainty behind every prediction.</p>
+              </li>
+              <li class="skill-item">
+                <p class="skill-category-tag">Category: C · Mathematics &amp; Statistics</p>
+                <div class="skill-top">
+                  <h4 class="skill-name">Descriptive Statistics</h4>
+                  <span class="skill-status skill-status--learning">Learning</span>
+                </div>
+                <p class="skill-importance">Importance: Core</p>
+                <div class="skill-bar" role="img" aria-label="Illustrative progress: 40 percent">
+                  <span class="skill-fill fill-40"></span>
+                </div>
+                <p class="skill-why">Why it matters: Summarises a dataset before any modelling begins.</p>
+              </li>
+              <li class="skill-item">
+                <p class="skill-category-tag">Category: C · Mathematics &amp; Statistics</p>
+                <div class="skill-top">
+                  <h4 class="skill-name">Inferential Statistics</h4>
+                  <span class="skill-status">Not Started</span>
+                </div>
+                <p class="skill-importance">Importance: High</p>
+                <div class="skill-bar" role="img" aria-label="Illustrative progress: 0 percent">
+                  <span class="skill-fill fill-0"></span>
+                </div>
+                <p class="skill-why">Why it matters: Lets you generalise beyond the sample you have.</p>
+              </li>
+              <li class="skill-item">
+                <p class="skill-category-tag">Category: C · Mathematics &amp; Statistics</p>
+                <div class="skill-top">
+                  <h4 class="skill-name">Hypothesis Testing</h4>
+                  <span class="skill-status">Not Started</span>
+                </div>
+                <p class="skill-importance">Importance: High</p>
+                <div class="skill-bar" role="img" aria-label="Illustrative progress: 0 percent">
+                  <span class="skill-fill fill-0"></span>
+                </div>
+                <p class="skill-why">Why it matters: Tests whether an observed effect is likely real.</p>
+              </li>
+            </ul>
+          </article>
+          <article class="card skill-category">
+            <div class="skill-cat-head">
+              <span class="category-letter" aria-hidden="true">D</span>
+              <div>
+                <h3>Databases</h3>
+                <p>Getting data out of storage efficiently and accurately. 3 skills.</p>
+              </div>
+            </div>
+            <ul class="skill-list">
+              <li class="skill-item">
+                <p class="skill-category-tag">Category: D · Databases</p>
+                <div class="skill-top">
+                  <h4 class="skill-name">SQL</h4>
+                  <span class="skill-status">Not Started</span>
+                </div>
+                <p class="skill-importance">Importance: Core</p>
+                <div class="skill-bar" role="img" aria-label="Illustrative progress: 0 percent">
+                  <span class="skill-fill fill-0"></span>
+                </div>
+                <p class="skill-why">Why it matters: The standard way to query and reshape stored data.</p>
+              </li>
+              <li class="skill-item">
+                <p class="skill-category-tag">Category: D · Databases</p>
+                <div class="skill-top">
+                  <h4 class="skill-name">MySQL</h4>
+                  <span class="skill-status">Not Started</span>
+                </div>
+                <p class="skill-importance">Importance: High</p>
+                <div class="skill-bar" role="img" aria-label="Illustrative progress: 0 percent">
+                  <span class="skill-fill fill-0"></span>
+                </div>
+                <p class="skill-why">Why it matters: A widely used relational database for practice.</p>
+              </li>
+              <li class="skill-item">
+                <p class="skill-category-tag">Category: D · Databases</p>
+                <div class="skill-top">
+                  <h4 class="skill-name">Database Management</h4>
+                  <span class="skill-status">Not Started</span>
+                </div>
+                <p class="skill-importance">Importance: Useful</p>
+                <div class="skill-bar" role="img" aria-label="Illustrative progress: 0 percent">
+                  <span class="skill-fill fill-0"></span>
+                </div>
+                <p class="skill-why">Why it matters: Designing tables and keys keeps data trustworthy.</p>
+              </li>
+            </ul>
+          </article>
+          <article class="card skill-category">
+            <div class="skill-cat-head">
+              <span class="category-letter" aria-hidden="true">E</span>
+              <div>
+                <h3>Machine Learning</h3>
+                <p>Building, testing and improving predictive models. 9 skills.</p>
+              </div>
+            </div>
+            <ul class="skill-list">
+              <li class="skill-item">
+                <p class="skill-category-tag">Category: E · Machine Learning</p>
+                <div class="skill-top">
+                  <h4 class="skill-name">Supervised Learning</h4>
+                  <span class="skill-status">Not Started</span>
+                </div>
+                <p class="skill-importance">Importance: Core</p>
+                <div class="skill-bar" role="img" aria-label="Illustrative progress: 0 percent">
+                  <span class="skill-fill fill-0"></span>
+                </div>
+                <p class="skill-why">Why it matters: Learn from labelled examples to make predictions.</p>
+              </li>
+              <li class="skill-item">
+                <p class="skill-category-tag">Category: E · Machine Learning</p>
+                <div class="skill-top">
+                  <h4 class="skill-name">Unsupervised Learning</h4>
+                  <span class="skill-status">Not Started</span>
+                </div>
+                <p class="skill-importance">Importance: High</p>
+                <div class="skill-bar" role="img" aria-label="Illustrative progress: 0 percent">
+                  <span class="skill-fill fill-0"></span>
+                </div>
+                <p class="skill-why">Why it matters: Finds structure when labels are not available.</p>
+              </li>
+              <li class="skill-item">
+                <p class="skill-category-tag">Category: E · Machine Learning</p>
+                <div class="skill-top">
+                  <h4 class="skill-name">Linear Regression</h4>
+                  <span class="skill-status skill-status--learning">Learning</span>
+                </div>
+                <p class="skill-importance">Importance: Core</p>
+                <div class="skill-bar" role="img" aria-label="Illustrative progress: 30 percent">
+                  <span class="skill-fill fill-30"></span>
+                </div>
+                <p class="skill-why">Why it matters: The baseline model for continuous outcomes.</p>
+              </li>
+              <li class="skill-item">
+                <p class="skill-category-tag">Category: E · Machine Learning</p>
+                <div class="skill-top">
+                  <h4 class="skill-name">Logistic Regression</h4>
+                  <span class="skill-status">Not Started</span>
+                </div>
+                <p class="skill-importance">Importance: Core</p>
+                <div class="skill-bar" role="img" aria-label="Illustrative progress: 0 percent">
+                  <span class="skill-fill fill-0"></span>
+                </div>
+                <p class="skill-why">Why it matters: The baseline model for classification problems.</p>
+              </li>
+              <li class="skill-item">
+                <p class="skill-category-tag">Category: E · Machine Learning</p>
+                <div class="skill-top">
+                  <h4 class="skill-name">Decision Trees</h4>
+                  <span class="skill-status">Not Started</span>
+                </div>
+                <p class="skill-importance">Importance: High</p>
+                <div class="skill-bar" role="img" aria-label="Illustrative progress: 0 percent">
+                  <span class="skill-fill fill-0"></span>
+                </div>
+                <p class="skill-why">Why it matters: Interpretable rules that handle non-linear patterns.</p>
+              </li>
+              <li class="skill-item">
+                <p class="skill-category-tag">Category: E · Machine Learning</p>
+                <div class="skill-top">
+                  <h4 class="skill-name">Random Forest</h4>
+                  <span class="skill-status">Not Started</span>
+                </div>
+                <p class="skill-importance">Importance: High</p>
+                <div class="skill-bar" role="img" aria-label="Illustrative progress: 0 percent">
+                  <span class="skill-fill fill-0"></span>
+                </div>
+                <p class="skill-why">Why it matters: Reduces tree instability through ensembling.</p>
+              </li>
+              <li class="skill-item">
+                <p class="skill-category-tag">Category: E · Machine Learning</p>
+                <div class="skill-top">
+                  <h4 class="skill-name">XGBoost</h4>
+                  <span class="skill-status">Not Started</span>
+                </div>
+                <p class="skill-importance">Importance: High</p>
+                <div class="skill-bar" role="img" aria-label="Illustrative progress: 0 percent">
+                  <span class="skill-fill fill-0"></span>
+                </div>
+                <p class="skill-why">Why it matters: A strong gradient-boosting model for tabular data.</p>
+              </li>
+              <li class="skill-item">
+                <p class="skill-category-tag">Category: E · Machine Learning</p>
+                <div class="skill-top">
+                  <h4 class="skill-name">Model Evaluation</h4>
+                  <span class="skill-status">Not Started</span>
+                </div>
+                <p class="skill-importance">Importance: Core</p>
+                <div class="skill-bar" role="img" aria-label="Illustrative progress: 0 percent">
+                  <span class="skill-fill fill-0"></span>
+                </div>
+                <p class="skill-why">Why it matters: Accuracy alone misleads; metrics prove usefulness.</p>
+              </li>
+              <li class="skill-item">
+                <p class="skill-category-tag">Category: E · Machine Learning</p>
+                <div class="skill-top">
+                  <h4 class="skill-name">Feature Engineering</h4>
+                  <span class="skill-status">Not Started</span>
+                </div>
+                <p class="skill-importance">Importance: Core</p>
+                <div class="skill-bar" role="img" aria-label="Illustrative progress: 0 percent">
+                  <span class="skill-fill fill-0"></span>
+                </div>
+                <p class="skill-why">Why it matters: Often improves results more than changing models.</p>
+              </li>
+            </ul>
+          </article>
+          <article class="card skill-category">
+            <div class="skill-cat-head">
+              <span class="category-letter" aria-hidden="true">F</span>
+              <div>
+                <h3>Data Science Tools</h3>
+                <p>The everyday environment for experiments and version control. 5 skills.</p>
+              </div>
+            </div>
+            <ul class="skill-list">
+              <li class="skill-item">
+                <p class="skill-category-tag">Category: F · Data Science Tools</p>
+                <div class="skill-top">
+                  <h4 class="skill-name">Jupyter Notebook</h4>
+                  <span class="skill-status skill-status--learning">Learning</span>
+                </div>
+                <p class="skill-importance">Importance: Core</p>
+                <div class="skill-bar" role="img" aria-label="Illustrative progress: 45 percent">
+                  <span class="skill-fill fill-45"></span>
+                </div>
+                <p class="skill-why">Why it matters: The standard place to explore and document analysis.</p>
+              </li>
+              <li class="skill-item">
+                <p class="skill-category-tag">Category: F · Data Science Tools</p>
+                <div class="skill-top">
+                  <h4 class="skill-name">Google Colab</h4>
+                  <span class="skill-status skill-status--learning">Learning</span>
+                </div>
+                <p class="skill-importance">Importance: Useful</p>
+                <div class="skill-bar" role="img" aria-label="Illustrative progress: 45 percent">
+                  <span class="skill-fill fill-45"></span>
+                </div>
+                <p class="skill-why">Why it matters: Free compute and easy sharing for experiments.</p>
+              </li>
+              <li class="skill-item">
+                <p class="skill-category-tag">Category: F · Data Science Tools</p>
+                <div class="skill-top">
+                  <h4 class="skill-name">Git</h4>
+                  <span class="skill-status skill-status--learning">Learning</span>
+                </div>
+                <p class="skill-importance">Importance: Core</p>
+                <div class="skill-bar" role="img" aria-label="Illustrative progress: 35 percent">
+                  <span class="skill-fill fill-35"></span>
+                </div>
+                <p class="skill-why">Why it matters: Tracks changes and protects your work.</p>
+              </li>
+              <li class="skill-item">
+                <p class="skill-category-tag">Category: F · Data Science Tools</p>
+                <div class="skill-top">
+                  <h4 class="skill-name">GitHub</h4>
+                  <span class="skill-status skill-status--learning">Learning</span>
+                </div>
+                <p class="skill-importance">Importance: Core</p>
+                <div class="skill-bar" role="img" aria-label="Illustrative progress: 35 percent">
+                  <span class="skill-fill fill-35"></span>
+                </div>
+                <p class="skill-why">Why it matters: Publishes evidence of your work to employers.</p>
+              </li>
+              <li class="skill-item">
+                <p class="skill-category-tag">Category: F · Data Science Tools</p>
+                <div class="skill-top">
+                  <h4 class="skill-name">VS Code</h4>
+                  <span class="skill-status skill-status--learning">Learning</span>
+                </div>
+                <p class="skill-importance">Importance: Useful</p>
+                <div class="skill-bar" role="img" aria-label="Illustrative progress: 50 percent">
+                  <span class="skill-fill fill-50"></span>
+                </div>
+                <p class="skill-why">Why it matters: A dependable editor for scripts and projects.</p>
+              </li>
+            </ul>
+          </article>
+          <article class="card skill-category">
+            <div class="skill-cat-head">
+              <span class="category-letter" aria-hidden="true">G</span>
+              <div>
+                <h3>Advanced Skills</h3>
+                <p>Areas to explore after the core foundations are steady. 6 skills.</p>
+              </div>
+            </div>
+            <ul class="skill-list">
+              <li class="skill-item">
+                <p class="skill-category-tag">Category: G · Advanced Skills</p>
+                <div class="skill-top">
+                  <h4 class="skill-name">Deep Learning</h4>
+                  <span class="skill-status">Not Started</span>
+                </div>
+                <p class="skill-importance">Importance: Emerging</p>
+                <div class="skill-bar" role="img" aria-label="Illustrative progress: 0 percent">
+                  <span class="skill-fill fill-0"></span>
+                </div>
+                <p class="skill-why">Why it matters: Needed for images, text and complex pattern tasks.</p>
+              </li>
+              <li class="skill-item">
+                <p class="skill-category-tag">Category: G · Advanced Skills</p>
+                <div class="skill-top">
+                  <h4 class="skill-name">Natural Language Processing</h4>
+                  <span class="skill-status">Not Started</span>
+                </div>
+                <p class="skill-importance">Importance: Emerging</p>
+                <div class="skill-bar" role="img" aria-label="Illustrative progress: 0 percent">
+                  <span class="skill-fill fill-0"></span>
+                </div>
+                <p class="skill-why">Why it matters: Makes unstructured text analysable.</p>
+              </li>
+              <li class="skill-item">
+                <p class="skill-category-tag">Category: G · Advanced Skills</p>
+                <div class="skill-top">
+                  <h4 class="skill-name">Generative AI</h4>
+                  <span class="skill-status">Not Started</span>
+                </div>
+                <p class="skill-importance">Importance: Emerging</p>
+                <div class="skill-bar" role="img" aria-label="Illustrative progress: 0 percent">
+                  <span class="skill-fill fill-0"></span>
+                </div>
+                <p class="skill-why">Why it matters: An expanding area of applied AI work.</p>
+              </li>
+              <li class="skill-item">
+                <p class="skill-category-tag">Category: G · Advanced Skills</p>
+                <div class="skill-top">
+                  <h4 class="skill-name">MLOps</h4>
+                  <span class="skill-status">Not Started</span>
+                </div>
+                <p class="skill-importance">Importance: Emerging</p>
+                <div class="skill-bar" role="img" aria-label="Illustrative progress: 0 percent">
+                  <span class="skill-fill fill-0"></span>
+                </div>
+                <p class="skill-why">Why it matters: Keeps models reproducible, deployed and monitored.</p>
+              </li>
+              <li class="skill-item">
+                <p class="skill-category-tag">Category: G · Advanced Skills</p>
+                <div class="skill-top">
+                  <h4 class="skill-name">Cloud Computing</h4>
+                  <span class="skill-status">Not Started</span>
+                </div>
+                <p class="skill-importance">Importance: Emerging</p>
+                <div class="skill-bar" role="img" aria-label="Illustrative progress: 0 percent">
+                  <span class="skill-fill fill-0"></span>
+                </div>
+                <p class="skill-why">Why it matters: Where modern data pipelines and models run.</p>
+              </li>
+              <li class="skill-item">
+                <p class="skill-category-tag">Category: G · Advanced Skills</p>
+                <div class="skill-top">
+                  <h4 class="skill-name">Big Data Technologies</h4>
+                  <span class="skill-status">Not Started</span>
+                </div>
+                <p class="skill-importance">Importance: Emerging</p>
+                <div class="skill-bar" role="img" aria-label="Illustrative progress: 0 percent">
+                  <span class="skill-fill fill-0"></span>
+                </div>
+                <p class="skill-why">Why it matters: Handles datasets too large for one machine.</p>
+              </li>
+            </ul>
+          </article>
+          <article class="card skill-category">
+            <div class="skill-cat-head">
+              <span class="category-letter" aria-hidden="true">H</span>
+              <div>
+                <h3>Data Communication</h3>
+                <p>Making the result visible, understandable and usable. 4 skills.</p>
+              </div>
+            </div>
+            <ul class="skill-list">
+              <li class="skill-item">
+                <p class="skill-category-tag">Category: H · Data Communication</p>
+                <div class="skill-top">
+                  <h4 class="skill-name">Power BI</h4>
+                  <span class="skill-status">Not Started</span>
+                </div>
+                <p class="skill-importance">Importance: High</p>
+                <div class="skill-bar" role="img" aria-label="Illustrative progress: 0 percent">
+                  <span class="skill-fill fill-0"></span>
+                </div>
+                <p class="skill-why">Why it matters: A common industry tool for interactive dashboards.</p>
+              </li>
+              <li class="skill-item">
+                <p class="skill-category-tag">Category: H · Data Communication</p>
+                <div class="skill-top">
+                  <h4 class="skill-name">Tableau</h4>
+                  <span class="skill-status">Not Started</span>
+                </div>
+                <p class="skill-importance">Importance: High</p>
+                <div class="skill-bar" role="img" aria-label="Illustrative progress: 0 percent">
+                  <span class="skill-fill fill-0"></span>
+                </div>
+                <p class="skill-why">Why it matters: Another widely requested dashboarding platform.</p>
+              </li>
+              <li class="skill-item">
+                <p class="skill-category-tag">Category: H · Data Communication</p>
+                <div class="skill-top">
+                  <h4 class="skill-name">Data Storytelling</h4>
+                  <span class="skill-status">Not Started</span>
+                </div>
+                <p class="skill-importance">Importance: Core</p>
+                <div class="skill-bar" role="img" aria-label="Illustrative progress: 0 percent">
+                  <span class="skill-fill fill-0"></span>
+                </div>
+                <p class="skill-why">Why it matters: Explains what the result means and why it matters.</p>
+              </li>
+              <li class="skill-item">
+                <p class="skill-category-tag">Category: H · Data Communication</p>
+                <div class="skill-top">
+                  <h4 class="skill-name">Dashboard Development</h4>
+                  <span class="skill-status">Not Started</span>
+                </div>
+                <p class="skill-importance">Importance: High</p>
+                <div class="skill-bar" role="img" aria-label="Illustrative progress: 0 percent">
+                  <span class="skill-fill fill-0"></span>
+                </div>
+                <p class="skill-why">Why it matters: Puts key measures in front of decision-makers.</p>
+              </li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tight">
+      <div class="shell">
+        <div class="cta-inner">
+          <div>
+            <h2>From learning to direction.</h2>
+            <p>The career page explains which of these categories matter most for a Data Scientist and where the project experience fits.</p>
+          </div>
+          <div class="cta-actions">
+            <a class="btn btn-primary" href="../career/index.html">Open career dashboard</a>
+            <a class="btn btn-ghost" href="../projects/index.html">View projects</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="../index.html" aria-label="Mohan Babu University home">
+            <img class="brand-logo" src="../assets/img/mbu-logo.jpg" alt="Mohan Babu University logo" width="46" height="46">
+            <span class="brand-text">
+              <span class="brand-name">Mohan Babu University</span>
+              <span class="brand-sub">Academic Portal</span>
+            </span>
+          </a>
+          <p>
+            A calm, considered academic portal for the students of Mohan Babu
+            University. Built with semantic HTML and pure CSS.
+          </p>
+          <p class="footer-note">Department of Data Science</p>
+        </div>
+
+        <div class="footer-col">
+          <h3>Explore</h3>
+          <ul>
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="../Subjects/cloud-computing/index.html">Cloud Computing</a></li>
+            <li><a href="../hackathons/index.html">Hackathons</a></li>
+            <li><a href="../projects/index.html">Projects</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Learn</h3>
+          <ul>
+            <li><a href="../Subjects/data-science/index.html">Data Science Lab</a></li>
+            <li><a href="index.html">Skill Learn</a></li>
+            <li><a href="../career/index.html">Career studio</a></li>
+            <li><a href="../hackathons/index.html">Hackathon guide</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Academic</h3>
+          <address>
+            <strong>Semester V · 2026–27</strong><br>
+            Faculty of Computing<br>
+            Mohan Babu University<br>
+            Tirupati, Andhra Pradesh
+          </address>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 Mohan Babu University · Tirupati</span>
+        <span>Designed with pure HTML &amp; CSS · No JavaScript</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

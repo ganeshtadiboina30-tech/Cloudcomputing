@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="fw-title fw-desc">
+  <title id="fw-title">FireWatchAI illustrative visual</title>
+  <desc id="fw-desc">Abstract map grid with thermal detection markers. This is a placeholder illustration, not a project screenshot.</desc>
+
+  <rect width="640" height="360" rx="18" fill="#f6f2ea"/>
+
+  <g stroke="#e5dece" stroke-width="1">
+    <path d="M40 0v360M120 0v360M200 0v360M280 0v360M360 0v360M440 0v360M520 0v360M600 0v360"/>
+    <path d="M0 45h640M0 90h640M0 135h640M0 180h640M0 225h640M0 270h640M0 315h640"/>
+  </g>
+
+  <path d="M0 262 C80 242 132 286 210 250 S330 178 410 210 S520 250 640 196"
+        fill="none" stroke="#c6a15b" stroke-width="3" stroke-linecap="round" opacity="0.75"/>
+  <path d="M0 296 C90 276 140 318 224 282 S342 214 424 244 S536 280 640 230"
+        fill="none" stroke="#d4c7b1" stroke-width="2" stroke-linecap="round"/>
+
+  <g>
+    <circle cx="196" cy="132" r="48" fill="#f3e9d6" opacity="0.9"/>
+    <circle cx="196" cy="132" r="28" fill="#e3c48c" opacity="0.95"/>
+    <circle cx="196" cy="132" r="11" fill="#a8422a"/>
+    <circle cx="196" cy="132" r="4" fill="#fffdf9"/>
+  </g>
+  <g>
+    <circle cx="420" cy="98" r="36" fill="#f3e9d6" opacity="0.9"/>
+    <circle cx="420" cy="98" r="20" fill="#e3c48c" opacity="0.95"/>
+    <circle cx="420" cy="98" r="8" fill="#a8422a"/>
+  </g>
+  <g>
+    <circle cx="332" cy="236" r="26" fill="#f3e9d6" opacity="0.9"/>
+    <circle cx="332" cy="236" r="13" fill="#e3c48c" opacity="0.95"/>
+    <circle cx="332" cy="236" r="5" fill="#a8422a"/>
+  </g>
+
+  <g stroke="#1b3c66" stroke-width="2" fill="none" opacity="0.85">
+    <circle cx="522" cy="188" r="12"/>
+    <path d="M522 168v40M502 188h40"/>
+  </g>
+
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="1.2">
+    <rect x="44" y="36" width="152" height="30" rx="15" fill="#0b1a30"/>
+    <text x="120" y="56" fill="#c6a15b" text-anchor="middle">NASA FIRMS</text>
+    <rect x="44" y="76" width="122" height="30" rx="15" fill="#fffdf9" stroke="#d4c7b1"/>
+    <text x="105" y="96" fill="#2b3a51" text-anchor="middle">OSM GEO</text>
+    <rect x="466" y="286" width="130" height="30" rx="15" fill="#0b1a30"/>
+    <text x="531" y="306" fill="#c6a15b" text-anchor="middle">CLASSIFY</text>
+  </g>
+
+  <text x="46" y="335" font-family="Segoe UI, Arial, sans-serif" font-size="10" letter-spacing="1" fill="#5d6b7e">
+    ILLUSTRATIVE VISUAL — NOT A SCREENSHOT
+  </text>
+</svg>

@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Mohan Babu University project portfolio - FireWatchAI project brief, objectives, documented technologies and a reusable project card design.">
+  <title>Projects · Mohan Babu University</title>
+  <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="nav-shell">
+      <a class="brand" href="../index.html" aria-label="Mohan Babu University home">
+        <img class="brand-logo" src="../assets/img/mbu-logo.jpg" alt="Mohan Babu University logo" width="46" height="46">
+        <span class="brand-text">
+          <span class="brand-name">Mohan Babu University</span>
+          <span class="brand-sub">Academic Portal</span>
+        </span>
+      </a>
+
+      <input class="nav-toggle" type="checkbox" id="nav-toggle" aria-label="Toggle navigation menu">
+      <label class="nav-toggle-label" for="nav-toggle">
+        <span class="bar bar-1"></span>
+        <span class="bar bar-2"></span>
+        <span class="bar bar-3"></span>
+      </label>
+
+      <nav class="primary-nav" aria-label="Primary">
+        <ul class="nav-list">
+          <li class="nav-item"><a class="nav-link" href="../index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="../Subjects/cloud-computing/index.html">Cloud Computing</a></li>
+          <li class="nav-item nav-dropdown">
+            <button class="nav-link nav-toggle-btn" type="button" aria-haspopup="true">
+              Subjects
+              <span class="caret" aria-hidden="true"></span>
+            </button>
+            <ul class="dropdown-menu">
+              <li>
+                <a class="dropdown-link" href="../Subjects/cloud-computing/index.html">
+                  <span class="dropdown-icon" aria-hidden="true">C</span>
+                  <span class="dropdown-text">
+                    <span class="dropdown-title">Cloud Computing</span>
+                    <span class="dropdown-desc">Modules, labs &amp; service models</span>
+                  </span>
+                </a>
+              </li>
+              <li>
+                <a class="dropdown-link" href="../Subjects/data-science/index.html">
+                  <span class="dropdown-icon" aria-hidden="true">D</span>
+                  <span class="dropdown-text">
+                    <span class="dropdown-title">Data Science</span>
+                    <span class="dropdown-desc">The complete laboratory project</span>
+                  </span>
+                </a>
+              </li>
+            </ul>
+          </li>
+          <li class="nav-item"><a class="nav-link" href="../hackathons/index.html">Hackathons</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html" aria-current="page">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="../skill-learn/index.html">Skill Learn</a></li>
+          <li class="nav-item"><a class="nav-link" href="../career/index.html">Career</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="shell">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="../index.html">Home</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">Projects</span>
+        </nav>
+        <p class="eyebrow">Portfolio · Documented work</p>
+        <h1>Projects.</h1>
+        <p class="lead">
+A small, honest portfolio: one featured project shown with its brief, objectives and documented technologies, plus a reusable card structure for the work that follows.
+        </p>
+        <div class="chip-row">
+          <span class="chip">1 featured project</span>
+          <span class="chip">Reusable card design</span>
+          <span class="chip">Brief-based record</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="portfolio" aria-labelledby="portfolio-title">
+      <div class="shell">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Featured project</p>
+            <h2 id="portfolio-title">FireWatchAI.</h2>
+          </div>
+          <p>
+            This record is built from the project brief and an existing
+            descriptive portfolio entry. No source files, report, repository
+            URL or live build were available here, so implementation claims are
+            deliberately limited.
+          </p>
+        </div>
+
+        <div class="portfolio-grid">
+          <article class="portfolio-card">
+            <div class="portfolio-media">
+              <img src="../assets/img/firewatchai-visual.svg" alt="Illustrative map graphic with thermal detection markers representing FireWatchAI">
+              <p class="visual-caption">Illustrative placeholder — not a screenshot.</p>
+            </div>
+
+            <div class="portfolio-body">
+              <p class="card-kicker">Featured · Project brief</p>
+              <h3>
+                Detection and Classification of Industrial Fires and Persistent
+                Thermal Sources Using NASA FIRMS, OSM &amp; Satellite Data
+              </h3>
+              <p>
+                FireWatchAI is designed to identify and classify industrial
+                fires and persistent thermal sources using NASA FIRMS satellite
+                fire data, OpenStreetMap geographic information and machine
+                learning.
+              </p>
+
+              <div class="detail-block">
+                <h4>Problem statement</h4>
+                <p>
+                  Satellite fire detections carry little meaning until they are
+                  placed in geographic context. The project asks how fire data
+                  and map data can be combined to separate likely source types
+                  for the agencies responsible for monitoring and response.
+                </p>
+              </div>
+
+              <div class="detail-block">
+                <h4>Objectives</h4>
+                <ul>
+                  <li>Monitor satellite-based fire detections.</li>
+                  <li>Identify persistent thermal sources.</li>
+                  <li>Classify sources into industries, mining, agriculture, gas flares and wildfires.</li>
+                  <li>Apply XGBoost-based classification as described in the project brief.</li>
+                  <li>Visualise fire detection locations geographically.</li>
+                  <li>Support environmental monitoring and disaster-management agencies.</li>
+                </ul>
+              </div>
+
+              <div class="detail-block">
+                <h4>Target users</h4>
+                <p>
+                  Environmental agencies · Government monitoring departments ·
+                  Disaster-management authorities.
+                </p>
+              </div>
+
+              <div class="portfolio-tags">
+                <p class="card-kicker">Documented technologies</p>
+                <div class="tag-row tag-row--flush">
+                  <span class="tag">Python</span>
+                  <span class="tag">NASA FIRMS data</span>
+                  <span class="tag">OpenStreetMap (OSM)</span>
+                  <span class="tag">Satellite data processing</span>
+                  <span class="tag">Machine learning / XGBoost (brief)</span>
+                  <span class="tag">Geospatial visualisation</span>
+                </div>
+              </div>
+
+              <div class="detail-block">
+                <h4>My contributions</h4>
+                <p>
+                  No contribution record was available in the workspace. Add
+                  verified contributions here when the repository or report is
+                  available — for example, exactly which parts of the pipeline
+                  you personally built.
+                </p>
+              </div>
+
+              <div class="portfolio-links">
+                <span class="link-unavailable">GitHub repository — not provided yet</span>
+                <span class="link-unavailable">Live demo — not provided yet</span>
+              </div>
+
+              <p class="verification-note">
+                Verification note: the only FireWatchAI record found was a
+                descriptive portfolio entry and the brief supplied for this
+                page. No code, notebook, report, repository URL or demo was
+                available, so the technologies above are documented project
+                concepts, not independently verified implementation.
+              </p>
+            </div>
+          </article>
+
+          <article class="card">
+            <p class="card-kicker">Reusable template</p>
+            <h3>How to add the next project</h3>
+            <p>
+              Every project uses the same card structure: visual, overview,
+              problem, objectives, technologies, contributions and links.
+            </p>
+            <ul class="check-list mt-24">
+              <li>Duplicate the project card markup in this file.</li>
+              <li>Replace the placeholder SVG with a real screenshot when one exists.</li>
+              <li>Update the title, overview, problem, objectives and tags.</li>
+              <li>Replace the unavailable-link chips with real anchors only when the URLs exist.</li>
+            </ul>
+            <p class="small mt-24">
+              Keeps the portfolio consistent without scripts, frameworks or a
+              build step.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--paper" id="record" aria-labelledby="record-title">
+      <div class="shell">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Project record</p>
+            <h2 id="record-title">What is known, and what is not.</h2>
+          </div>
+          <p>
+            Separating the two keeps the portfolio useful now and easy to
+            strengthen later.
+          </p>
+        </div>
+
+        <div class="grid grid-3">
+          <article class="card">
+            <p class="card-kicker">From the brief</p>
+            <h3>Documented</h3>
+            <p>
+              Project title, purpose, objectives, target users and the intended
+              technology stack are described in the supplied brief.
+            </p>
+          </article>
+          <article class="card">
+            <p class="card-kicker">From existing files</p>
+            <h3>Corroborated</h3>
+            <p>
+              A separate portfolio data entry names FireWatchAI and lists
+              Python, NASA FIRMS, OpenStreetMap, satellite data and a hedged
+              note on machine learning / XGBoost.
+            </p>
+          </article>
+          <article class="card">
+            <p class="card-kicker">Not yet available</p>
+            <h3>To add later</h3>
+            <p>
+              Source code, notebooks, results, screenshots, verified
+              contributions, a repository URL and a live demo link.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tight">
+      <div class="shell">
+        <div class="cta-inner">
+          <div>
+            <h2>A project with a purpose.</h2>
+            <p>See how FireWatchAI connects to the skills on the Data Scientist roadmap, and where the remaining gaps are.</p>
+          </div>
+          <div class="cta-actions">
+            <a class="btn btn-primary" href="../career/index.html">Career dashboard</a>
+            <a class="btn btn-ghost" href="../hackathons/index.html">Hackathons</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="../index.html" aria-label="Mohan Babu University home">
+            <img class="brand-logo" src="../assets/img/mbu-logo.jpg" alt="Mohan Babu University logo" width="46" height="46">
+            <span class="brand-text">
+              <span class="brand-name">Mohan Babu University</span>
+              <span class="brand-sub">Academic Portal</span>
+            </span>
+          </a>
+          <p>
+            A calm, considered academic portal for the students of Mohan Babu
+            University. Built with semantic HTML and pure CSS.
+          </p>
+          <p class="footer-note">Department of Data Science</p>
+        </div>
+
+        <div class="footer-col">
+          <h3>Explore</h3>
+          <ul>
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="../Subjects/cloud-computing/index.html">Cloud Computing</a></li>
+            <li><a href="../hackathons/index.html">Hackathons</a></li>
+            <li><a href="index.html">Projects</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Learn</h3>
+          <ul>
+            <li><a href="../Subjects/data-science/index.html">Data Science Lab</a></li>
+            <li><a href="../skill-learn/index.html">Skill Learn</a></li>
+            <li><a href="../career/index.html">Career studio</a></li>
+            <li><a href="../hackathons/index.html">Hackathon guide</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Academic</h3>
+          <address>
+            <strong>Semester V · 2026–27</strong><br>
+            Faculty of Computing<br>
+            Mohan Babu University<br>
+            Tirupati, Andhra Pradesh
+          </address>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 Mohan Babu University · Tirupati</span>
+        <span>Designed with pure HTML &amp; CSS · No JavaScript</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
