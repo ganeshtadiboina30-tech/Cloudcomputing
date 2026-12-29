@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Cloud Computing Lab Experiment 1 - create a Virtual Machine on VirtualBox with Ubuntu 14.04 LTS using IaaS, with step-by-step instructions and screenshots.">
+  <title>Exp 1 · Virtual Machine on VirtualBox · Cloud Computing Lab</title>
+  <link rel="icon" href="../../../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../../assets/css/styles.css">
+  <script src="experiments.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="nav-shell">
+      <a class="brand" href="../../../index.html" aria-label="Mohan Babu University home">
+        <img class="brand-logo" src="../../../assets/img/mbu-logo.jpg" alt="Mohan Babu University logo" width="46" height="46">
+        <span class="brand-text">
+          <span class="brand-name">Mohan Babu University</span>
+          <span class="brand-sub">Academic Portal</span>
+        </span>
+      </a>
+
+      <input class="nav-toggle" type="checkbox" id="nav-toggle" aria-label="Toggle navigation menu">
+      <label class="nav-toggle-label" for="nav-toggle">
+        <span class="bar bar-1"></span>
+        <span class="bar bar-2"></span>
+        <span class="bar bar-3"></span>
+      </label>
+
+      <nav class="primary-nav" aria-label="Primary">
+        <ul class="nav-list">
+          <li class="nav-item"><a class="nav-link" href="../../../index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="../index.html" aria-current="page">Cloud Computing</a></li>
+          <li class="nav-item nav-dropdown">
+            <button class="nav-link nav-toggle-btn" type="button" aria-haspopup="true">
+              Subjects
+              <span class="caret" aria-hidden="true"></span>
+            </button>
+            <ul class="dropdown-menu">
+              <li>
+                <a class="dropdown-link" href="../index.html">
+                  <span class="dropdown-icon" aria-hidden="true">C</span>
+                  <span class="dropdown-text">
+                    <span class="dropdown-title">Cloud Computing</span>
+                    <span class="dropdown-desc">Modules, labs &amp; service models</span>
+                  </span>
+                </a>
+              </li>
+              <li>
+                <a class="dropdown-link" href="../../data-science/index.html">
+                  <span class="dropdown-icon" aria-hidden="true">D</span>
+                  <span class="dropdown-text">
+                    <span class="dropdown-title">Data Science</span>
+                    <span class="dropdown-desc">The complete laboratory project</span>
+                  </span>
+                </a>
+              </li>
+            </ul>
+          </li>
+          <li class="nav-item"><a class="nav-link" href="../../../hackathons/index.html">Hackathons</a></li>
+          <li class="nav-item"><a class="nav-link" href="../../../projects/index.html">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="../../../skill-learn/index.html">Skill Learn</a></li>
+          <li class="nav-item"><a class="nav-link" href="../../../career/index.html">Career</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero page-hero--lab">
+      <div class="shell">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="../../../index.html">Home</a>
+          <span aria-hidden="true">/</span>
+          <a href="../index.html">Cloud Computing</a>
+          <span aria-hidden="true">/</span>
+          <a href="../index.html#experiments">Experiments</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page">Exp 1</span>
+        </nav>
+        <p class="eyebrow">Cloud Computing · Lab I</p>
+        <h1>Exp 1: Create a Virtual Machine</h1>
+        <p class="lead">
+          Create a virtual machine on Oracle VirtualBox with Ubuntu 14.04 LTS,
+          2&nbsp;GB RAM and hard disk configuration through Infrastructure as a
+          Service (IaaS) — full matter, steps and screenshots from CC Lab 1.docx.
+        </p>
+        <div class="chip-row">
+          <span class="chip">Experiment 1</span>
+          <span class="chip">10 steps</span>
+          <span class="chip">10 screenshots</span>
+          <span class="chip">IaaS · VirtualBox</span>
+          <span class="chip">Ubuntu 14.04 LTS</span>
+        </div>
+        <div class="hero-actions lab-hero-actions">
+          <a class="btn btn-gold" href="../../../CC%20Lab%201.docx" download="CC Lab 1.docx">Download Word file</a>
+          <button class="btn btn-light" type="button" data-print-lab>Print lab</button>
+          <a class="btn btn-light" href="../index.html#experiments">← Back to Experiments</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tight lab-body-section">
+      <div class="shell">
+        <div class="lab-layout">
+          <aside class="lab-sidebar">
+            <nav class="lab-toc" aria-label="Experiment contents">
+              <p class="card-kicker">In this experiment</p>
+              <ol class="lab-toc-list">
+                <li><a href="#aim">Aim &amp; experiment question</a></li>
+              <li><a href="#step-1"><span>Step 1</span> Download VirtualBox</a></li>
+              <li><a href="#step-2"><span>Step 2</span> Download Ubuntu 14.04 LTS ISO</a></li>
+              <li><a href="#step-3"><span>Step 3</span> Create a New Virtual Machine</a></li>
+              <li><a href="#step-4"><span>Step 4</span> Allocate Memory</a></li>
+              <li><a href="#step-5"><span>Step 5</span> Create a Virtual Hard Disk</a></li>
+              <li><a href="#step-6"><span>Step 6</span> Choose Hard Disk Storage</a></li>
+              <li><a href="#step-7"><span>Step 7</span> Configure VM Settings</a></li>
+              <li><a href="#step-8"><span>Step 8</span> Start the VM</a></li>
+              <li><a href="#step-9"><span>Step 9</span> Install Ubuntu</a></li>
+              <li><a href="#step-10"><span>Step 10</span> Complete Installation</a></li>
+              <li><a href="#output"><span>Output</span> Final result</a></li>
+              </ol>
+            </nav>
+            <div class="callout lab-tip">
+              <h3>Disk size note</h3>
+              <p>
+                The question specifies a 200&nbsp;GB hard disk. With
+                <strong>Dynamically allocated</strong> storage, 200&nbsp;GB only
+                reserves capacity — physical space is used as files grow. For a
+                basic installation, 10&nbsp;GB or more also works.
+              </p>
+            </div>
+          </aside>
+
+          <div class="lab-content">
+            <h2 class="sr-only">Experiment matter, procedure and output</h2>
+
+            <div class="callout lab-aim" id="aim">
+              <p class="card-kicker">Experiment question · CC Lab 1.docx</p>
+              <p class="lab-aim-text">Create a Virtual Machine on Virtual Box with Ubuntu 14LTs files, 2GB RAM and 200GB Hard Disk configuration through Infrastructure as a Service (IaaS).</p>
+            </div>
+
+          <article class="lab-step" id="step-1">
+            <div class="lab-step-head">
+              <span class="lab-step-num">01</span>
+              <h3>Step 1: Download VirtualBox</h3>
+            </div>
+            <p>Go to the official VirtualBox website (<a href="https://www.virtualbox.org" target="_blank" rel="noopener">https://www.virtualbox.org</a>) and download the appropriate version for your operating system. Install VirtualBox on your computer.</p>
+          </article>
+
+          <article class="lab-step" id="step-2">
+            <div class="lab-step-head">
+              <span class="lab-step-num">02</span>
+              <h3>Step 2: Download Ubuntu 14.04 LTS ISO</h3>
+            </div>
+            <p>Go to the official Ubuntu website (<a href="https://releases.ubuntu.com/14.04/" target="_blank" rel="noopener">https://releases.ubuntu.com/14.04/</a>) and download the Ubuntu 14.04 LTS ISO file.</p>
+          </article>
+
+          <article class="lab-step" id="step-3">
+            <div class="lab-step-head">
+              <span class="lab-step-num">03</span>
+              <h3>Step 3: Create a New Virtual Machine</h3>
+            </div>
+            <p>Open VirtualBox and click on "New" to create a new virtual machine. Enter a name for your VM (e.g., "Ubuntu 14 LTS") and choose "Linux" as the type and "Ubuntu (64-bit)" as the version.</p>
+            <div class="lab-figures lab-figures--single">
+              <figure class="lab-figure">
+                <a class="lab-figure-link" href="../../../assets/img/lab-1/image1.jpeg" target="_blank" rel="noopener" data-lightbox data-caption="Creating a new virtual machine in Oracle VM VirtualBox Manager.">
+                  <img src="../../../assets/img/lab-1/image1.jpeg" alt="Creating a new virtual machine in Oracle VM VirtualBox Manager." width="795" height="450" loading="lazy">
+                </a>
+                <figcaption>Creating a new virtual machine in Oracle VM VirtualBox Manager.</figcaption>
+              </figure>
+            </div>
+          </article>
+
+          <article class="lab-step" id="step-4">
+            <div class="lab-step-head">
+              <span class="lab-step-num">04</span>
+              <h3>Step 4: Allocate Memory</h3>
+            </div>
+            <p>Choose the amount of RAM you want to allocate to the virtual machine. For Ubuntu 14.04, it is recommended to allocate at least 1-2 GB of RAM. Click "Next."</p>
+            <div class="lab-figures lab-figures--single">
+              <figure class="lab-figure">
+                <a class="lab-figure-link" href="../../../assets/img/lab-1/image2.png" target="_blank" rel="noopener" data-lightbox data-caption="Allocating memory (RAM) to the virtual machine.">
+                  <img src="../../../assets/img/lab-1/image2.png" alt="Allocating memory (RAM) to the virtual machine." width="337" height="380" loading="lazy">
+                </a>
+                <figcaption>Allocating memory (RAM) to the virtual machine.</figcaption>
+              </figure>
+            </div>
+          </article>
+
+          <article class="lab-step" id="step-5">
+            <div class="lab-step-head">
+              <span class="lab-step-num">05</span>
+              <h3>Step 5: Create a Virtual Hard Disk</h3>
+            </div>
+            <p>Select "Create a virtual hard disk now" and click "Create." Choose "VDI (VirtualBox Disk Image)" as the hard disk file type and click "Next."</p>
+            <div class="lab-figures">
+              <figure class="lab-figure">
+                <a class="lab-figure-link" href="../../../assets/img/lab-1/image4.png" target="_blank" rel="noopener" data-lightbox data-caption="Hard disk file type selection while creating the virtual hard disk.">
+                  <img src="../../../assets/img/lab-1/image4.png" alt="Hard disk file type selection while creating the virtual hard disk." width="339" height="394" loading="lazy">
+                </a>
+                <figcaption>Hard disk file type selection while creating the virtual hard disk.</figcaption>
+              </figure>
+              <figure class="lab-figure">
+                <a class="lab-figure-link" href="../../../assets/img/lab-1/image5.png" target="_blank" rel="noopener" data-lightbox data-caption="Virtual hard disk creation options.">
+                  <img src="../../../assets/img/lab-1/image5.png" alt="Virtual hard disk creation options." width="413" height="448" loading="lazy">
+                </a>
+                <figcaption>Virtual hard disk creation options.</figcaption>
+              </figure>
+            </div>
+          </article>
+
+          <article class="lab-step" id="step-6">
+            <div class="lab-step-head">
+              <span class="lab-step-num">06</span>
+              <h3>Step 6: Choose Hard Disk Storage</h3>
+            </div>
+            <p>Select "Dynamically allocated" as the storage option and choose the size for the virtual hard disk. A minimum of 10 GB is recommended for a basic Ubuntu installation. Click "Create."</p>
+            <div class="lab-figures lab-figures--single">
+              <figure class="lab-figure">
+                <a class="lab-figure-link" href="../../../assets/img/lab-1/image8.png" target="_blank" rel="noopener" data-lightbox data-caption="Choosing hard disk storage type and size.">
+                  <img src="../../../assets/img/lab-1/image8.png" alt="Choosing hard disk storage type and size." width="422" height="456" loading="lazy">
+                </a>
+                <figcaption>Choosing hard disk storage type and size.</figcaption>
+              </figure>
+            </div>
+          </article>
+
+          <article class="lab-step" id="step-7">
+            <div class="lab-step-head">
+              <span class="lab-step-num">07</span>
+              <h3>Step 7: Configure VM Settings</h3>
+            </div>
+            <p>Select the newly created VM from the VirtualBox Manager and click on "Settings." In the settings window, navigate to the "Storage" tab, and under "Controller: IDE," click on the icon to add the Ubuntu ISO file you downloaded earlier. This will be used as a bootable disk for the VM.</p>
+            <div class="lab-figures">
+              <figure class="lab-figure">
+                <a class="lab-figure-link" href="../../../assets/img/lab-1/image10.jpeg" target="_blank" rel="noopener" data-lightbox data-caption="Opening Settings for the newly created virtual machine.">
+                  <img src="../../../assets/img/lab-1/image10.jpeg" alt="Opening Settings for the newly created virtual machine." width="643" height="445" loading="lazy">
+                </a>
+                <figcaption>Opening Settings for the newly created virtual machine.</figcaption>
+              </figure>
+              <figure class="lab-figure">
+                <a class="lab-figure-link" href="../../../assets/img/lab-1/image11.png" target="_blank" rel="noopener" data-lightbox data-caption="Storage settings — attaching the Ubuntu ISO under Controller: IDE.">
+                  <img src="../../../assets/img/lab-1/image11.png" alt="Storage settings — attaching the Ubuntu ISO under Controller: IDE." width="670" height="472" loading="lazy">
+                </a>
+                <figcaption>Storage settings — attaching the Ubuntu ISO under Controller: IDE.</figcaption>
+              </figure>
+            </div>
+          </article>
+
+          <article class="lab-step" id="step-8">
+            <div class="lab-step-head">
+              <span class="lab-step-num">08</span>
+              <h3>Step 8: Start the VM</h3>
+            </div>
+            <p>Click "OK" to close the settings window. Now, select your VM again and click on "Start." The VM will boot from the Ubuntu ISO file.</p>
+            <div class="lab-figures lab-figures--single">
+              <figure class="lab-figure">
+                <a class="lab-figure-link" href="../../../assets/img/lab-1/image13.jpeg" target="_blank" rel="noopener" data-lightbox data-caption="Starting the virtual machine from VirtualBox Manager.">
+                  <img src="../../../assets/img/lab-1/image13.jpeg" alt="Starting the virtual machine from VirtualBox Manager." width="884" height="497" loading="lazy">
+                </a>
+                <figcaption>Starting the virtual machine from VirtualBox Manager.</figcaption>
+              </figure>
+            </div>
+          </article>
+
+          <article class="lab-step" id="step-9">
+            <div class="lab-step-head">
+              <span class="lab-step-num">09</span>
+              <h3>Step 9: Install Ubuntu</h3>
+            </div>
+            <p>In the VirtualBox VM window, you will see the Ubuntu installer. Select your language and click "Install Ubuntu." Follow the installation wizard, selecting your time zone, keyboard layout, and user details as prompted.</p>
+            <div class="lab-figures lab-figures--single">
+              <figure class="lab-figure">
+                <a class="lab-figure-link" href="../../../assets/img/lab-1/image15.jpeg" target="_blank" rel="noopener" data-lightbox data-caption="Ubuntu installer running inside the virtual machine.">
+                  <img src="../../../assets/img/lab-1/image15.jpeg" alt="Ubuntu installer running inside the virtual machine." width="856" height="481" loading="lazy">
+                </a>
+                <figcaption>Ubuntu installer running inside the virtual machine.</figcaption>
+              </figure>
+            </div>
+          </article>
+
+          <article class="lab-step" id="step-10">
+            <div class="lab-step-head">
+              <span class="lab-step-num">10</span>
+              <h3>Step 10: Complete Installation</h3>
+            </div>
+            <p>After the installation is complete, the VM will prompt you to remove the installation medium (the Ubuntu ISO). Click "Continue" to do so, and the VM will restart.</p>
+          </article>
+
+          <section class="lab-step lab-output" id="output" aria-labelledby="output-heading">
+            <div class="lab-step-head">
+              <span class="lab-step-num lab-step-num--out">OUT</span>
+              <h3 id="output-heading">Output</h3>
+            </div>
+            <p>The completed Ubuntu installation running inside VirtualBox.</p>
+            <div class="lab-figures lab-figures--single">
+            <figure class="lab-figure">
+              <a class="lab-figure-link" href="../../../assets/img/lab-1/image17.jpeg" target="_blank" rel="noopener" data-lightbox data-caption="Final output — Ubuntu installed and running on VirtualBox.">
+                <img src="../../../assets/img/lab-1/image17.jpeg" alt="Final output — Ubuntu installed and running on VirtualBox." width="930" height="523" loading="lazy">
+              </a>
+              <figcaption>Final output — Ubuntu installed and running on VirtualBox.</figcaption>
+            </figure>
+            </div>
+          </section>
+
+            <div class="lab-end-nav">
+              <a class="btn btn-primary" href="../index.html#experiments">← Back to all experiments</a>
+              <a class="btn btn-ghost" href="../../../CC%20Lab%201.docx" download="CC Lab 1.docx">Download original .docx</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="../../../index.html" aria-label="Mohan Babu University home">
+            <img class="brand-logo" src="../../../assets/img/mbu-logo.jpg" alt="Mohan Babu University logo" width="46" height="46">
+            <span class="brand-text">
+              <span class="brand-name">Mohan Babu University</span>
+              <span class="brand-sub">Academic Portal</span>
+            </span>
+          </a>
+          <p>
+            A calm, considered academic portal for the students of Mohan Babu
+            University. Built with semantic HTML, CSS and JavaScript.
+          </p>
+          <p class="footer-note">Department of Data Science</p>
+        </div>
+
+        <div class="footer-col">
+          <h3>Explore</h3>
+          <ul>
+            <li><a href="../../../index.html">Home</a></li>
+            <li><a href="../index.html">Cloud Computing</a></li>
+            <li><a href="../index.html#experiments">Experiments</a></li>
+            <li><a href="../../../projects/index.html">Projects</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Learn</h3>
+          <ul>
+            <li><a href="../../data-science/index.html">Data Science Lab</a></li>
+            <li><a href="../../../skill-learn/index.html">Skill Learn</a></li>
+            <li><a href="../../../career/index.html">Career studio</a></li>
+            <li><a href="../../../hackathons/index.html">Hackathon guide</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Academic</h3>
+          <address>
+            <strong>Semester V · 2026–27</strong><br>
+            Faculty of Computing<br>
+            Mohan Babu University<br>
+            Tirupati, Andhra Pradesh
+          </address>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 Mohan Babu University · Tirupati</span>
+        <span>Experiment 1 · Source: CC Lab 1.docx</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="lightbox" id="lab-lightbox" hidden role="dialog" aria-modal="true" aria-label="Screenshot viewer">
+    <div class="lightbox-backdrop" data-lightbox-close></div>
+    <div class="lightbox-bar">
+      <span class="lightbox-counter" id="lightbox-counter"></span>
+      <div class="lightbox-bar-actions">
+        <a class="lightbox-link" id="lightbox-open-original" href="#" target="_blank" rel="noopener">Open original</a>
+        <button class="lightbox-close" type="button" data-lightbox-close aria-label="Close viewer">×</button>
+      </div>
+    </div>
+    <button class="lightbox-arrow lightbox-prev" type="button" data-lightbox-prev aria-label="Previous image">‹</button>
+    <figure class="lightbox-figure">
+      <img id="lightbox-img" src="" alt="">
+      <figcaption id="lightbox-caption"></figcaption>
+    </figure>
+    <button class="lightbox-arrow lightbox-next" type="button" data-lightbox-next aria-label="Next image">›</button>
+  </div>
+</body>
+</html>

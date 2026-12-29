@@ -7,6 +7,7 @@
   <title>Cloud Computing · Mohan Babu University</title>
   <link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../../assets/css/styles.css">
+  <script src="experiments/experiments.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -352,7 +353,59 @@
       </div>
     </section>
 
-    <section class="section section--paper" aria-labelledby="using-title">
+    <section class="section section--paper" id="experiments" aria-labelledby="experiments-title">
+      <div class="shell">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Laboratory work</p>
+            <h2 id="experiments-title">Experiments</h2>
+          </div>
+          <p>
+            Lab experiments with matter, questions, steps and screenshots. Click
+            an experiment to open its full content in a new tab.
+          </p>
+        </div>
+
+        <div class="exp-toolbar">
+          <button class="btn btn-primary" id="add-exp-btn" type="button" aria-haspopup="dialog" aria-controls="add-exp-dialog">
+            +AddExp
+          </button>
+          <p class="exp-toolbar-note">Add your own questions, notes and pictures, or import a Word (.docx) lab file.</p>
+        </div>
+
+        <div class="material-grid" id="experiment-grid">
+          <article class="material-card exp-card">
+            <div class="material-head">
+              <span class="material-icon material-icon--exp" aria-hidden="true">01</span>
+              <div>
+                <h3><a href="experiments/lab-1.html" target="_blank" rel="noopener">Exp 1 · Create a Virtual Machine on VirtualBox</a></h3>
+                <p class="exp-summary">
+                  <strong>Question:</strong> Create a Virtual Machine on VirtualBox with Ubuntu 14 LTS,
+                  2&nbsp;GB RAM and 200&nbsp;GB hard disk configuration through Infrastructure as a Service
+                  (IaaS). Includes all 10 steps, screenshots and final output from the Word file.
+                </p>
+              </div>
+            </div>
+            <ul class="material-meta">
+              <li>IaaS · VirtualBox</li>
+              <li>10 steps</li>
+              <li>10 screenshots</li>
+              <li>CC Lab 1.docx</li>
+            </ul>
+            <div class="material-actions">
+              <a class="btn btn-primary" href="experiments/lab-1.html" target="_blank" rel="noopener">Open Exp 1</a>
+              <a class="btn btn-ghost" href="../../CC%20Lab%201.docx" download="CC Lab 1.docx">Download .docx</a>
+            </div>
+          </article>
+        </div>
+
+        <noscript>
+          <p class="mt-20 muted">Enable JavaScript to use +AddExp. Exp 1 above opens directly in a new tab.</p>
+        </noscript>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="using-title">
       <div class="shell">
         <div class="section-head">
           <div>
@@ -413,7 +466,7 @@
           </a>
           <p>
             A calm, considered academic portal for the students of Mohan Babu
-            University. Built with semantic HTML and pure CSS.
+            University. Built with semantic HTML, CSS and JavaScript.
           </p>
           <p class="footer-note">Department of Data Science</p>
         </div>
@@ -451,9 +504,59 @@
 
       <div class="footer-bottom">
         <span>© 2026 Mohan Babu University · Tirupati</span>
-        <span>Designed with pure HTML &amp; CSS · No JavaScript</span>
+        <span>Designed with HTML, CSS &amp; JavaScript</span>
       </div>
     </div>
   </footer>
+
+  <dialog class="exp-dialog" id="add-exp-dialog" aria-labelledby="add-exp-title">
+    <div class="exp-dialog-inner">
+      <div class="exp-dialog-head">
+        <div>
+          <p class="card-kicker">Cloud Computing · Lab</p>
+          <h3 id="add-exp-title">Add a new experiment</h3>
+          <p>Add experiment matter, questions and pictures — or import a Word (.docx) lab file.</p>
+        </div>
+        <button class="dialog-close" type="button" data-close-dialog aria-label="Close dialog">×</button>
+      </div>
+      <form class="exp-form" id="add-exp-form">
+        <div class="field">
+          <label for="exp-title-input">Experiment topic / title</label>
+          <input type="text" id="exp-title-input" placeholder="e.g. Install Hadoop in pseudo-distributed mode" maxlength="160">
+          <p class="field-hint">Leave blank to label it “Exp N” automatically.</p>
+        </div>
+
+        <div class="field">
+          <label for="exp-matter-input">Matter / Questions / Steps</label>
+          <textarea id="exp-matter-input" placeholder="Write the experiment question, aim, procedure or questions here...&#10;&#10;Step 1: ...&#10;Step 2: ..."></textarea>
+        </div>
+
+        <div class="field">
+          <span class="field-label">Pictures / Screenshots</span>
+          <div class="file-drop">
+            <input type="file" id="exp-images-input" accept="image/*" multiple>
+          </div>
+          <div class="preview-thumbs" id="exp-image-previews" aria-live="polite"></div>
+        </div>
+
+        <div class="exp-divider">or import Word file</div>
+
+        <div class="field">
+          <label for="exp-docx-input">Import .docx lab file (extracts text and pictures)</label>
+          <div class="file-drop">
+            <input type="file" id="exp-docx-input" accept=".docx,application/vnd.openxmlformats-officedocument.wordprocessingml.document">
+          </div>
+          <p class="doc-status" id="exp-docx-status" aria-live="polite"></p>
+        </div>
+
+        <p class="exp-form-error" id="exp-form-error" role="alert" hidden></p>
+
+        <div class="exp-form-actions">
+          <button class="btn btn-ghost" type="button" data-close-dialog>Cancel</button>
+          <button class="btn btn-primary" id="save-exp-btn" type="submit">Add Experiment</button>
+        </div>
+      </form>
+    </div>
+  </dialog>
 </body>
 </html>
